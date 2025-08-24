@@ -24,6 +24,7 @@ public class Calculator {
         double result = switch (operation) {
             //Add Num1 to Num2.
             case "add" -> firstNum + secondNum;
+            case "subtract" -> firstNum - secondNum;
             default -> {
                 System.out.println("Invalid operation");
                 validOperation = false;
